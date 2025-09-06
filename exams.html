@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الاختبارات | Learn Arabic</title>
+    <link rel="stylesheet" href="css/updated-style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="css/audio-controls.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>تعلم اللغة العربية</h1>
+            <p class="subtitle">موقع شامل لتعلم قواعد اللغة العربية</p>
+            <nav>
+                <ul>
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="alphabet.html">الحروف الأبجدية</a></li>
+                    <li><a href="vocabulary.html">المفردات</a></li>
+                    <li><a href="grammar.html">القواعد النحوية</a></li>
+                    <li><a href="exercises.html">تمارين</a></li>
+                    <li><a href="lessons.html">الدروس</a></li>
+                    <li><a href="exams.html">الاختبارات</a></li>
+                    <li><a href="dictionary.html">القاموس</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <h1>اختبارات اللغة العربية</h1>
+                <p>اختبر مستواك في اللغة العربية من خلال هذه الاختبارات التفاعلية</p>
+            </div>
+        </section>
+
+        <section class="content-section">
+            <div class="container">
+                <h2 class="section-title">اختبارات المستوى المبتدئ</h2>
+                <div class="exams-grid">
+                    <div class="exam-block animate-fade-in">
+                        <h3><i class="fas fa-spell-check"></i> اختبار الحروف الأبجدية</h3>
+                        <p>اختبر معرفتك بالحروف الأبجدية العربية وأشكالها المختلفة</p>
+                        <div class="exam-info">
+                            <span><i class="fas fa-clock"></i> 10 دقائق</span>
+                            <span><i class="fas fa-question-circle"></i> 15 سؤال</span>
+                        </div>
+                        <a href="exam-alphabet.html" class="btn btn-secondary">ابدأ الاختبار</a>
+                    </div>
+                    
+                    <div class="exam-block animate-fade-in">
+                        <h3><i class="fas fa-language"></i> اختبار المفردات الأساسية</h3>
+                        <p>اختبر معرفتك بالمفردات الأساسية في اللغة العربية</p>
+                        <div class="exam-info">
+                            <span><i class="fas fa-clock"></i> 15 دقيقة</span>
+                            <span><i class="fas fa-question-circle"></i> 20 سؤال</span>
+                        </div>
+                        <a href="exam-vocabulary.html" class="btn btn-secondary">ابدأ الاختبار</a>
+                    </div>
+                    
+                    <div class="exam-block animate-fade-in">
+                        <h3><i class="fas fa-headphones"></i> اختبار الاستماع</h3>
+                        <p>اختبر قدرتك على فهم اللغة العربية المنطوقة</p>
+                        <div class="exam-info">
+                            <span><i class="fas fa-clock"></i> 20 دقيقة</span>
+                            <span><i class="fas fa-question-circle"></i> 10 أسئلة</span>
+                        </div>
+                        <a href="#" class="btn btn-secondary" onclick="startExam('listening')">ابدأ الاختبار</a>
+                    </div>
+                </div>
+
+                <h2 class="section-title">اختبارات المستوى المتوسط</h2>
+                <div class="exams-grid">
+                    <div class="exam-block animate-fade-in">
+                        <h3><i class="fas fa-book"></i> اختبار القواعد النحوية</h3>
+                        <p>اختبر معرفتك بقواعد النحو الأساسية في اللغة العربية</p>
+                        <div class="exam-info">
+                            <span><i class="fas fa-clock"></i> 25 دقيقة</span>
+                            <span><i class="fas fa-question-circle"></i> 20 سؤال</span>
+                        </div>
+                        <a href="exam-grammar.html" class="btn btn-secondary">ابدأ الاختبار</a>
+                    </div>
+                    
+                    <div class="exam-block animate-fade-in">
+                        <h3><i class="fas fa-pen"></i> اختبار الكتابة</h3>
+                        <p>اختبر قدرتك على كتابة جمل صحيحة باللغة العربية</p>
+                        <div class="exam-info">
+                            <span><i class="fas fa-clock"></i> 30 دقيقة</span>
+                            <span><i class="fas fa-question-circle"></i> 5 أسئلة</span>
+                        </div>
+                        <a href="#" class="btn btn-secondary" onclick="startExam('writing')">ابدأ الاختبار</a>
+                    </div>
+                    
+                    <div class="exam-block animate-fade-in">
+                        <h3><i class="fas fa-comments"></i> اختبار المحادثة</h3>
+                        <p>اختبر قدرتك على التحدث باللغة العربية في مواقف مختلفة</p>
+                        <div class="exam-info">
+                            <span><i class="fas fa-clock"></i> 20 دقيقة</span>
+                            <span><i class="fas fa-question-circle"></i> 8 أسئلة</span>
+                        </div>
+                        <a href="#" class="btn btn-secondary" onclick="startExam('conversation')">ابدأ الاختبار</a>
+                    </div>
+                </div>
+
+                <div id="exam-container" class="exam-container" style="display: none;">
+                    <div class="exam-header">
+                        <h3 id="exam-title">عنوان الاختبار</h3>
+                        <div class="exam-timer">
+                            <i class="fas fa-clock"></i> <span id="exam-timer">00:00</span>
+                        </div>
+                    </div>
+                    
+                    <div id="question-container" class="question-container">
+                        <div class="exam-question" id="current-question">سؤال الاختبار</div>
+                        <div id="audio-container" style="display: none;" class="audio-container">
+                            <audio id="question-audio" controls>
+                                <source src="" type="audio/mpeg">
+                                متصفحك لا يدعم تشغيل الملفات الصوتية.
+                            </audio>
+                        </div>
+                        <div class="exam-options" id="options-container">
+                            <!-- Options will be inserted here dynamically -->
+                        </div>
+                    </div>
+                    
+                    <div class="exam-navigation">
+                        <button id="prev-btn" class="btn btn-secondary">السؤال السابق</button>
+                        <span id="question-counter">1 / 10</span>
+                        <button id="next-btn" class="btn btn-secondary">السؤال التالي</button>
+                    </div>
+                    
+                    <div class="exam-submit">
+                        <button id="submit-exam" class="btn">إنهاء الاختبار</button>
+                    </div>
+                </div>
+
+                <div id="exam-result" class="exam-result" style="display: none;">
+                    <h3>نتيجة الاختبار</h3>
+                    <div class="result-score">
+                        <span id="score-value">85</span>
+                        <span class="score-percent">%</span>
+                    </div>
+                    <p id="result-message">أحسنت! لقد اجتزت الاختبار بنجاح.</p>
+                    <div class="result-details">
+                        <div class="result-item">
+                            <span>الإجابات الصحيحة:</span>
+                            <span id="correct-answers">17/20</span>
+                        </div>
+                        <div class="result-item">
+                            <span>الوقت المستغرق:</span>
+                            <span id="time-taken">12:45</span>
+                        </div>
+                    </div>
+                    <div class="result-actions">
+                        <button id="review-answers" class="btn btn-secondary">مراجعة الإجابات</button>
+                        <button id="retry-exam" class="btn">إعادة الاختبار</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>جميع الحقوق محفوظة &copy; 2023 - موقع تعلم اللغة العربية</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+    <script>
+        // Exam data structure
+        const examData = {
+            'alphabet': {
+                title: 'اختبار الحروف الأبجدية',
+                duration: 10, // minutes
+                questions: [
+                    {
+                        text: 'ما هو الحرف الأول في الأبجدية العربية؟',
+                        options: ['أ', 'ب', 'ت', 'ث'],
+                        correctAnswer: 0,
+                        audio: null
+                    },
+                    {
+                        text: 'ما هو الحرف الذي يأتي بعد حرف الميم في الأبجدية العربية؟',
+                        options: ['ل', 'ن', 'ص', 'ع'],
+                        correctAnswer: 1,
+                        audio: null
+                    }
+                ]
+            },
+            'listening': {
+                title: 'اختبار الاستماع',
+                duration: 20, // minutes
+                questions: [
+                    {
+                        text: 'استمع إلى الصوت وحدد الحرف الصحيح',
+                        options: ['أ', 'ب', 'ت', 'ث'],
+                        correctAnswer: 0,
+                        audio: 'audio/alif.mp3'
+                    },
+                    {
+                        text: 'استمع إلى الكلمة وحدد معناها الصحيح',
+                        options: ['قلم', 'كتاب', 'مدرسة', 'طالب'],
+                        correctAnswer: 1,
+                        audio: 'audio/alif_word.mp3'
+                    }
+                ]
+            },
+            'basic-vocab': {
+                title: 'اختبار المفردات الأساسية',
+                duration: 15, // minutes
+                questions: [
+                    {
+                        text: 'ما معنى كلمة "كتاب" بالإنجليزية؟',
+                        options: ['Pen', 'Book', 'Table', 'Chair'],
+                        correctAnswer: 1,
+                        audio: null
+                    }
+                ]
+            },
+            'grammar': {
+                title: 'اختبار القواعد النحوية',
+                duration: 25, // minutes
+                questions: [
+                    {
+                        text: 'أي من الجمل التالية تحتوي على فعل مضارع؟',
+                        options: ['ذهب محمد إلى المدرسة', 'يذهب محمد إلى المدرسة', 'سيذهب محمد إلى المدرسة', 'اذهب إلى المدرسة'],
+                        correctAnswer: 1,
+                        audio: null
+                    }
+                ]
+            },
+            'writing': {
+                title: 'اختبار الكتابة',
+                duration: 30, // minutes
+                questions: [
+                    {
+                        text: 'اختر الجملة المكتوبة بشكل صحيح',
+                        options: ['انا احب اللغة العربية', 'أنا أحب اللغة العربية', 'انا أحب اللغه العربيه', 'أنا احب اللغه العربية'],
+                        correctAnswer: 1,
+                        audio: null
+                    }
+                ]
+            },
+            'conversation': {
+                title: 'اختبار المحادثة',
+                duration: 20, // minutes
+                questions: [
+                    {
+                        text: 'ما هو الرد المناسب على عبارة "صباح الخير"؟',
+                        options: ['مساء الخير', 'صباح النور', 'إلى اللقاء', 'شكراً'],
+                        correctAnswer: 1,
+                        audio: null
+                    }
+                ]
+            }
+        };
+        
+        // Current exam state
+        let currentExam = null;
+        let currentQuestionIndex = 0;
+        let userAnswers = [];
+        let timerInterval = null;
+        
+        // Sample exam functionality
+        function startExam(examType) {
+            // Set current exam
+            currentExam = examType;
+            currentQuestionIndex = 0;
+            userAnswers = new Array(examData[examType].questions.length).fill(-1);
+            
+            // Hide exam blocks and show exam container
+            document.querySelectorAll('.exams-grid').forEach(grid => {
+                grid.style.display = 'none';
+            });
+            document.getElementById('exam-container').style.display = 'block';
+            
+            // Set exam title
+            document.getElementById('exam-title').textContent = examData[examType].title;
+            
+            // Update question counter
+            updateQuestionCounter();
+            
+            // Load first question
+            loadQuestion(0);
+            
+            // Start timer
+            startTimer(examData[examType].duration * 60); // convert minutes to seconds
+        }
+        
+        function loadQuestion(index) {
+            const question = examData[currentExam].questions[index];
+            const audioContainer = document.getElementById('audio-container');
+            const questionAudio = document.getElementById('question-audio');
+            
+            // Set question text
+            document.getElementById('current-question').textContent = question.text;
+            
+            // Handle audio if present
+            if (question.audio) {
+                questionAudio.src = question.audio;
+                audioContainer.style.display = 'block';
+                questionAudio.load();
+                // Add error handling for audio files
+                questionAudio.onerror = function() {
+                    console.error('Error loading audio file:', question.audio);
+                    audioContainer.style.display = 'none';
+                    // Add a message about the audio issue
+                    const audioErrorMsg = document.createElement('div');
+                    audioErrorMsg.className = 'audio-error';
+                    audioErrorMsg.textContent = 'عذراً، الملف الصوتي غير متوفر حالياً';
+                    document.getElementById('current-question').appendChild(audioErrorMsg);
+                };
+            } else {
+                audioContainer.style.display = 'none';
+                questionAudio.src = '';
+            }
+            
+            // Set options
+            const optionsContainer = document.getElementById('options-container');
+            optionsContainer.innerHTML = '';
+            
+            question.options.forEach((option, i) => {
+                const optionElement = document.createElement('div');
+                optionElement.className = 'exam-option';
+                if (userAnswers[index] === i) {
+                    optionElement.classList.add('selected');
+                }
+                optionElement.textContent = option;
+                optionElement.dataset.index = i;
+                optionElement.addEventListener('click', function() {
+                    // Remove selected class from all options
+                    document.querySelectorAll('.exam-option').forEach(opt => {
+                        opt.classList.remove('selected');
+                    });
+                    // Add selected class to clicked option
+                    this.classList.add('selected');
+                    // Save user answer
+                    userAnswers[currentQuestionIndex] = parseInt(this.dataset.index);
+                });
+                optionsContainer.appendChild(optionElement);
+            });
+        }
+        
+        function updateQuestionCounter() {
+            const totalQuestions = examData[currentExam].questions.length;
+            document.getElementById('question-counter').textContent = `${currentQuestionIndex + 1} / ${totalQuestions}`;
+        }
+        
+        // Navigation buttons
+        document.getElementById('prev-btn').addEventListener('click', function() {
+            if (currentQuestionIndex > 0) {
+                currentQuestionIndex--;
+                loadQuestion(currentQuestionIndex);
+                updateQuestionCounter();
+            }
+        });
+        
+        document.getElementById('next-btn').addEventListener('click', function() {
+            const totalQuestions = examData[currentExam].questions.length;
+            if (currentQuestionIndex < totalQuestions - 1) {
+                currentQuestionIndex++;
+                loadQuestion(currentQuestionIndex);
+                updateQuestionCounter();
+            }
+        });
+        
+        function startTimer(duration) {
+            // Clear any existing timer
+            if (timerInterval) {
+                clearInterval(timerInterval);
+            }
+            
+            let timer = duration;
+            const timerDisplay = document.getElementById('exam-timer');
+            timerInterval = setInterval(function() {
+                const minutes = Math.floor(timer / 60);
+                const seconds = timer % 60;
+                
+                timerDisplay.textContent = 
+                    (minutes < 10 ? '0' + minutes : minutes) + ':' + 
+                    (seconds < 10 ? '0' + seconds : seconds);
+                
+                if (--timer < 0) {
+                    clearInterval(timerInterval);
+                    showResults();
+                }
+            }, 1000);
+            
+            return timerInterval;
+        }
+        
+        // Submit exam button
+        document.getElementById('submit-exam').addEventListener('click', function() {
+            showResults();
+        });
+        
+        function showResults() {
+            // Stop the timer
+            if (timerInterval) {
+                clearInterval(timerInterval);
+            }
+            
+            // Calculate score
+            let correctCount = 0;
+            const questions = examData[currentExam].questions;
+            
+            userAnswers.forEach((answer, index) => {
+                if (answer === questions[index].correctAnswer) {
+                    correctCount++;
+                }
+            });
+            
+            const scorePercent = Math.round((correctCount / questions.length) * 100);
+            
+            // Update result elements
+            document.getElementById('score-value').textContent = scorePercent;
+            document.getElementById('correct-answers').textContent = `${correctCount}/${questions.length}`;
+            
+            // Set result message based on score
+            const resultMessage = document.getElementById('result-message');
+            if (scorePercent >= 80) {
+                resultMessage.textContent = 'ممتاز! لقد اجتزت الاختبار بتفوق.';
+            } else if (scorePercent >= 60) {
+                resultMessage.textContent = 'جيد! لقد اجتزت الاختبار.';
+            } else {
+                resultMessage.textContent = 'حاول مرة أخرى للحصول على نتيجة أفضل.';
+            }
+            
+            // Show results container
+            document.getElementById('exam-container').style.display = 'none';
+            document.getElementById('exam-result').style.display = 'block';
+        }
+        
+        // Review answers button
+        document.getElementById('review-answers').addEventListener('click', function() {
+            // Hide results and show exam container again
+            document.getElementById('exam-result').style.display = 'none';
+            document.getElementById('exam-container').style.display = 'block';
+            
+            // Disable option selection during review
+            document.querySelectorAll('.exam-option').forEach(option => {
+                option.style.pointerEvents = 'none';
+            });
+        });
+        
+        // Retry exam button
+        document.getElementById('retry-exam').addEventListener('click', function() {
+            document.getElementById('exam-result').style.display = 'none';
+            document.querySelectorAll('.exams-grid').forEach(grid => {
+                grid.style.display = 'grid';
+            });
+        });
+        
+        // Handle back to exams list
+        window.addEventListener('popstate', function() {
+            if (document.getElementById('exam-container').style.display === 'block') {
+                document.getElementById('exam-container').style.display = 'none';
+                document.getElementById('exam-result').style.display = 'none';
+                document.querySelectorAll('.exams-grid').forEach(grid => {
+                    grid.style.display = 'grid';
+                });
+            }
+        });
+    </script>
+</body>
+</html>

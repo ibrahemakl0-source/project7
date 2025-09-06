@@ -1,0 +1,60 @@
+/* Exam specific styles */
+
+.exam-option {
+    padding: 12px 15px;
+    margin-bottom: 10px;
+    background-color: #f9f9f9;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.exam-option:hover {
+    background-color: #f0f0f0;
+    border-color: #ccc;
+}
+
+.exam-option.selected {
+    background-color: #e8f4ff;
+    border-color: #4a90e2;
+    font-weight: bold;
+    box-shadow: 0 0 5px rgba(74, 144, 226, 0.3);
+}
+
+.result-score {
+    font-size: 2.5rem;
+    font-weight: bold;
+    margin: 20px 0;
+    color: #4a90e2;
+    display: flex;
+    justify-content: center;
+    align-items: baseline;
+}
+
+.score-points {
+    font-size: 1.5rem;
+    color: #666;
+    margin-right: 5px;
+}
+
+.result-details {
+    background-color: #f9f9f9;
+    padding: 15px;
+    border-radius: 5px;
+    margin: 20px 0;
+}
+
+.result-item {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #eee;
+}
+
+.result-item:last-child {
+    margin-bottom: 0;
+    padding-bottom: 0;
+    border-bottom: none;
+}

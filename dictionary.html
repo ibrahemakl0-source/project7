@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>قاموس المفردات | Learn Arabic</title>
+    <link rel="stylesheet" href="css/updated-style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>تعلم اللغة العربية</h1>
+            <p class="subtitle">موقع شامل لتعلم قواعد اللغة العربية</p>
+            <nav>
+                <ul>
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="alphabet.html">الحروف الأبجدية</a></li>
+                    <li><a href="vocabulary.html">المفردات</a></li>
+                    <li><a href="grammar.html">القواعد النحوية</a></li>
+                    <li><a href="exercises.html">تمارين</a></li>
+                    <li><a href="lessons.html">الدروس</a></li>
+                    <li><a href="exams.html">الاختبارات</a></li>
+                    <li><a href="dictionary.html">القاموس</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <h1>قاموس المفردات العربية</h1>
+                <p>ابحث عن معاني الكلمات العربية وتعلم استخدامها في جمل مفيدة</p>
+            </div>
+        </section>
+
+        <section class="content-section">
+            <div class="container">
+                <div class="vocabulary-dictionary">
+                    <div class="dictionary-header">
+                        <h2>ابحث عن كلمة</h2>
+                        <div class="dictionary-search">
+                            <input type="text" placeholder="أدخل كلمة للبحث..." id="search-word">
+                            <button id="search-btn"><i class="fas fa-search"></i> بحث</button>
+                        </div>
+                    </div>
+
+                    <div class="dictionary-categories">
+                        <button class="category-btn active" data-category="all">الكل</button>
+                        <button class="category-btn" data-category="greetings">التحيات</button>
+                        <button class="category-btn" data-category="family">العائلة</button>
+                        <button class="category-btn" data-category="food">الطعام</button>
+                        <button class="category-btn" data-category="time">الوقت</button>
+                        <button class="category-btn" data-category="places">الأماكن</button>
+                    </div>
+
+                    <div id="dictionary-results">
+                        <!-- Word pairs will be displayed here -->
+                        <div class="word-pair" data-category="greetings">
+                            <div class="word-arabic-large">مرحباً</div>
+                            <div class="word-details">
+                                <div class="word-pronunciation">Marhaban</div>
+                                <div class="word-english">Hello</div>
+                                <div class="word-example">مرحباً، كيف حالك؟ (Hello, how are you?)</div>
+                                <button class="play-audio-btn"><i class="fas fa-volume-up"></i> استمع</button>
+                            </div>
+                        </div>
+
+                        <div class="word-pair" data-category="greetings">
+                            <div class="word-arabic-large">السلام عليكم</div>
+                            <div class="word-details">
+                                <div class="word-pronunciation">Assalamu Alaikum</div>
+                                <div class="word-english">Peace be upon you</div>
+                                <div class="word-example">السلام عليكم، أهلاً بكم في مدرستنا (Peace be upon you, welcome to our school)</div>
+                                <button class="play-audio-btn"><i class="fas fa-volume-up"></i> استمع</button>
+                            </div>
+                        </div>
+
+                        <div class="word-pair" data-category="family">
+                            <div class="word-arabic-large">أب</div>
+                            <div class="word-details">
+                                <div class="word-pronunciation">Ab</div>
+                                <div class="word-english">Father</div>
+                                <div class="word-example">أبي يعمل طبيباً (My father works as a doctor)</div>
+                                <button class="play-audio-btn"><i class="fas fa-volume-up"></i> استمع</button>
+                            </div>
+                        </div>
+
+                        <div class="word-pair" data-category="family">
+                            <div class="word-arabic-large">أم</div>
+                            <div class="word-details">
+                                <div class="word-pronunciation">Um</div>
+                                <div class="word-english">Mother</div>
+                                <div class="word-example">أمي تحب الطبخ (My mother loves cooking)</div>
+                                <button class="play-audio-btn"><i class="fas fa-volume-up"></i> استمع</button>
+                            </div>
+                        </div>
+
+                        <div class="word-pair" data-category="food">
+                            <div class="word-arabic-large">خبز</div>
+                            <div class="word-details">
+                                <div class="word-pronunciation">Khubz</div>
+                                <div class="word-english">Bread</div>
+                                <div class="word-example">أحب أكل الخبز الطازج (I like to eat fresh bread)</div>
+                                <button class="play-audio-btn"><i class="fas fa-volume-up"></i> استمع</button>
+                            </div>
+                        </div>
+
+                        <div class="word-pair" data-category="food">
+                            <div class="word-arabic-large">ماء</div>
+                            <div class="word-details">
+                                <div class="word-pronunciation">Ma'</div>
+                                <div class="word-english">Water</div>
+                                <div class="word-example">أشرب الماء كل يوم (I drink water every day)</div>
+                                <button class="play-audio-btn"><i class="fas fa-volume-up"></i> استمع</button>
+                            </div>
+                        </div>
+
+                        <div class="word-pair" data-category="time">
+                            <div class="word-arabic-large">اليوم</div>
+                            <div class="word-details">
+                                <div class="word-pronunciation">Al-yawm</div>
+                                <div class="word-english">Today</div>
+                                <div class="word-example">اليوم هو يوم جميل (Today is a beautiful day)</div>
+                                <button class="play-audio-btn"><i class="fas fa-volume-up"></i> استمع</button>
+                            </div>
+                        </div>
+
+                        <div class="word-pair" data-category="time">
+                            <div class="word-arabic-large">غداً</div>
+                            <div class="word-details">
+                                <div class="word-pronunciation">Ghadan</div>
+                                <div class="word-english">Tomorrow</div>
+                                <div class="word-example">سأذهب إلى المدرسة غداً (I will go to school tomorrow)</div>
+                                <button class="play-audio-btn"><i class="fas fa-volume-up"></i> استمع</button>
+                            </div>
+                        </div>
+
+                        <div class="word-pair" data-category="places">
+                            <div class="word-arabic-large">مدرسة</div>
+                            <div class="word-details">
+                                <div class="word-pronunciation">Madrasa</div>
+                                <div class="word-english">School</div>
+                                <div class="word-example">المدرسة كبيرة وجميلة (The school is big and beautiful)</div>
+                                <button class="play-audio-btn"><i class="fas fa-volume-up"></i> استمع</button>
+                            </div>
+                        </div>
+
+                        <div class="word-pair" data-category="places">
+                            <div class="word-arabic-large">بيت</div>
+                            <div class="word-details">
+                                <div class="word-pronunciation">Bayt</div>
+                                <div class="word-english">House</div>
+                                <div class="word-example">بيتنا قريب من المدرسة (Our house is close to the school)</div>
+                                <button class="play-audio-btn"><i class="fas fa-volume-up"></i> استمع</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="pagination">
+                        <button class="pagination-btn active">1</button>
+                        <button class="pagination-btn">2</button>
+                        <button class="pagination-btn">3</button>
+                        <button class="pagination-btn next">التالي &raquo;</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>جميع الحقوق محفوظة &copy; 2023 - موقع تعلم اللغة العربية</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+    <script>
+        // Dictionary functionality
+        document.addEventListener('DOMContentLoaded', function() {
+            // Category filtering
+            const categoryButtons = document.querySelectorAll('.category-btn');
+            const wordPairs = document.querySelectorAll('.word-pair');
+            
+            categoryButtons.forEach(button => {
+                button.addEventListener('click', function() {
+                    // Remove active class from all buttons
+                    categoryButtons.forEach(btn => btn.classList.remove('active'));
+                    // Add active class to clicked button
+                    this.classList.add('active');
+                    
+                    const category = this.getAttribute('data-category');
+                    
+                    // Show/hide word pairs based on category
+                    wordPairs.forEach(pair => {
+                        if (category === 'all' || pair.getAttribute('data-category') === category) {
+                            pair.style.display = 'flex';
+                        } else {
+                            pair.style.display = 'none';
+                        }
+                    });
+                });
+            });
+            
+            // Search functionality
+            const searchBtn = document.getElementById('search-btn');
+            const searchInput = document.getElementById('search-word');
+            
+            searchBtn.addEventListener('click', function() {
+                const searchTerm = searchInput.value.trim().toLowerCase();
+                
+                if (searchTerm === '') {
+                    // If search is empty, show all words
+                    wordPairs.forEach(pair => {
+                        pair.style.display = 'flex';
+                    });
+                    return;
+                }
+                
+                wordPairs.forEach(pair => {
+                    const arabicWord = pair.querySelector('.word-arabic-large').textContent.toLowerCase();
+                    const englishWord = pair.querySelector('.word-english').textContent.toLowerCase();
+                    
+                    if (arabicWord.includes(searchTerm) || englishWord.includes(searchTerm)) {
+                        pair.style.display = 'flex';
+                    } else {
+                        pair.style.display = 'none';
+                    }
+                });
+            });
+            
+            // Audio playback simulation
+            const audioButtons = document.querySelectorAll('.play-audio-btn');
+            
+            audioButtons.forEach(button => {
+                button.addEventListener('click', function() {
+                    const icon = this.querySelector('i');
+                    icon.classList.remove('fa-volume-up');
+                    icon.classList.add('fa-volume-down');
+                    
+                    // Simulate audio playback
+                    setTimeout(() => {
+                        icon.classList.remove('fa-volume-down');
+                        icon.classList.add('fa-volume-up');
+                    }, 2000);
+                });
+            });
+        });
+    </script>
+</body>
+</html>

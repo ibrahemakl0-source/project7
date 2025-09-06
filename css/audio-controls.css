@@ -1,0 +1,80 @@
+/* Audio Controls Styles */
+.audio-controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.play-button, .download-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 8px 15px;
+    border-radius: 5px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.play-button {
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+}
+
+.play-button:hover {
+    background-color: #3e8e41;
+}
+
+.download-button {
+    background-color: #2196F3;
+    color: white;
+    text-decoration: none;
+}
+
+.download-button:hover {
+    background-color: #0b7dda;
+}
+
+.play-button i, .download-button i {
+    margin-left: 0;
+    margin-right: 8px;
+}
+
+/* Audio container for exams */
+.audio-container {
+    margin: 15px 0;
+    text-align: center;
+}
+
+/* Audio error message styling */
+.audio-error {
+    color: #e74c3c;
+    background-color: #fadbd8;
+    padding: 10px;
+    border-radius: 5px;
+    margin: 10px 0;
+    font-size: 14px;
+    text-align: center;
+}
+
+.audio-container audio {
+    width: 100%;
+    max-width: 400px;
+    border-radius: 30px;
+    outline: none;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .audio-controls {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    
+    .play-button, .download-button {
+        width: 100%;
+        margin-bottom: 5px;
+    }
+}

@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تمارين | Learn Arabic</title>
+    <link rel="stylesheet" href="css/updated-style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="css/audio-controls.css">
+    <link rel="stylesheet" href="css/exercises-style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>تعلم اللغة العربية</h1>
+            <p class="subtitle">موقع شامل لتعلم قواعد اللغة العربية</p>
+            <nav>
+                <ul>
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="alphabet.html">الحروف الأبجدية</a></li>
+                    <li><a href="vocabulary.html">المفردات</a></li>
+                    <li><a href="grammar.html">القواعد النحوية</a></li>
+                    <li><a href="exercises.html">تمارين</a></li>
+                    <li><a href="lessons.html">الدروس</a></li>
+                    <li><a href="exams.html">الاختبارات</a></li>
+                    <li><a href="dictionary.html">القاموس</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <h1>تمارين تفاعلية</h1>
+                <p>تدرب على ما تعلمته من خلال هذه التمارين التفاعلية</p>
+            </div>
+        </section>
+
+        <section class="content-section">
+            <div class="container">
+                <h2>تمارين الاستماع والنطق</h2>
+                <p>استمع إلى الكلمات واختر الإجابة الصحيحة.</p>
+                
+                <!-- Listening Exercise 1 -->
+                <div class="exercise listening-exercise">
+                    <h3>تمرين 1: استمع واختر الكلمة الصحيحة</h3>
+                    <div class="exercise-content">
+                        <div class="audio-question">
+                            <p>استمع إلى الكلمة ثم اختر الإجابة الصحيحة:</p>
+                            <div class="audio-container">
+                                <audio controls>
+                                    <source src="audio/alif.mp3" type="audio/mpeg">
+                                    متصفحك لا يدعم تشغيل الملفات الصوتية.
+                                </audio>
+                            </div>
+                            <button class="play-button" data-audio="audio/exercises/marhaban.mp3">▶ استمع</button>
+                        </div>
+                        <div class="options">
+                            <div class="option" data-correct="true">مرحباً</div>
+                            <div class="option">شكراً</div>
+                            <div class="option">عفواً</div>
+                            <div class="option">مع السلامة</div>
+                        </div>
+                        <button class="submit-btn">تحقق من الإجابة</button>
+                        <div class="feedback"></div>
+                    </div>
+                </div>
+                
+                <!-- Listening Exercise 2 -->
+                <div class="exercise listening-exercise">
+                    <h3>تمرين 2: استمع واختر الحرف الصحيح</h3>
+                    <div class="exercise-content">
+                        <div class="audio-question">
+                            <p>استمع إلى الحرف ثم اختر الإجابة الصحيحة:</p>
+                            <div class="audio-container">
+                                <audio controls>
+                                    <source src="audio/alif_word.mp3" type="audio/mpeg">
+                                    متصفحك لا يدعم تشغيل الملفات الصوتية.
+                                </audio>
+                            </div>
+                        </div>
+                        <div class="options">
+                            <div class="option">أ</div>
+                            <div class="option">ب</div>
+                            <div class="option" data-correct="true">ج</div>
+                            <div class="option">د</div>
+                        </div>
+                        <button class="submit-btn">تحقق من الإجابة</button>
+                        <div class="feedback"></div>
+                    </div>
+                </div>
+                
+                <h2>تمارين النطق</h2>
+                <p>اقرأ الكلمات بصوت عالٍ واستمع إلى النطق الصحيح للتحقق.</p>
+                
+                <!-- Pronunciation Exercise -->
+                <div class="exercise pronunciation-exercise">
+                    <h3>تمرين 3: تدرب على نطق الكلمات</h3>
+                    <div class="exercise-content">
+                        <div class="pronunciation-list">
+                            <div class="pronunciation-item">
+                                <div class="word">كتاب</div>
+                                <div class="audio-container">
+                                    <audio controls>
+                                        <source src="audio/alif_word.mp3" type="audio/mpeg">
+                                        متصفحك لا يدعم تشغيل الملفات الصوتية.
+                                    </audio>
+                                </div>
+                                <div class="translation">Book (Kitab)</div>
+                                <button class="play-button" data-audio="audio/exercises/kitab.mp3">▶ استمع</button>
+                            </div>
+                            
+                            <div class="pronunciation-item">
+                                <div class="word">قلم</div>
+                                <div class="translation">Pen (Qalam)</div>
+                                <button class="play-button" data-audio="audio/exercises/qalam.mp3">▶ استمع</button>
+                            </div>
+                            
+                            <div class="pronunciation-item">
+                                <div class="word">مدرسة</div>
+                                <div class="translation">School (Madrasa)</div>
+                                <button class="play-button" data-audio="audio/exercises/madrasa.mp3">▶ استمع</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <h2>تمارين المطابقة</h2>
+                <p>اختر الترجمة الصحيحة للكلمات العربية.</p>
+                
+                <!-- Matching Exercise -->
+                <div class="exercise matching-exercise">
+                    <h3>تمرين 4: اختر الترجمة الصحيحة</h3>
+                    <div class="exercise-content">
+                        <div class="matching-question">
+                            <p>ما هي الترجمة الصحيحة لكلمة "بيت"؟</p>
+                            <button class="play-button" data-audio="audio/exercises/bayt.mp3">▶ استمع</button>
+                        </div>
+                        <div class="options">
+                            <div class="option">Car</div>
+                            <div class="option" data-correct="true">House</div>
+                            <div class="option">School</div>
+                            <div class="option">Book</div>
+                        </div>
+                        <button class="submit-btn">تحقق من الإجابة</button>
+                        <div class="feedback"></div>
+                    </div>
+                </div>
+                
+                <div class="pagination">
+                    <a href="#" class="active">1</a>
+                    <a href="#">2</a>
+                    <a href="#">3</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>جميع الحقوق محفوظة &copy; 2023 - موقع تعلم اللغة العربية</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

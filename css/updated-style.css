@@ -1,0 +1,899 @@
+/* Enhanced Arabic Website Styling - Updated Version */
+:root {
+    --primary-color: #1a5276;
+    --secondary-color: #d35400;
+    --accent-color: #2980b9;
+    --light-accent: #3498db;
+    --background-color: #f8f9fa;
+    --text-color: #333;
+    --border-color: #ddd;
+    --card-bg: #fff;
+    --success-color: #27ae60;
+    --warning-color: #f39c12;
+    --error-color: #e74c3c;
+    --gradient-start: #1a5276;
+    --gradient-end: #2980b9;
+    --highlight-color: #f1c40f;
+    --card-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    --hover-transition: all 0.3s ease;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Amiri', serif;
+    background-color: var(--background-color);
+    color: var(--text-color);
+    line-height: 1.6;
+    text-align: right;
+    direction: rtl;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+/* Header Styles */
+header {
+    background: linear-gradient(135deg, var(--gradient-start), var(--gradient-end));
+    color: white;
+    padding: 1.2rem 0;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 3px solid var(--secondary-color);
+}
+
+header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+    text-shadow: 1px 1px 3px rgba(0,0,0,0.3);
+}
+
+.subtitle {
+    font-size: 1.2rem;
+    margin-bottom: 1rem;
+    opacity: 0.9;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+nav ul li {
+    margin: 0 1rem;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 1.1rem;
+    transition: all 0.3s ease;
+    padding: 0.5rem 1rem;
+    border-radius: 4px;
+    position: relative;
+}
+
+nav ul li a::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: 0;
+    left: 0;
+    background-color: var(--secondary-color);
+    transition: width 0.3s ease;
+}
+
+nav ul li a:hover::after {
+    width: 100%;
+}
+
+nav ul li a:hover {
+    background-color: rgba(255,255,255,0.1);
+}
+
+/* Hero Section */
+.hero {
+    background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('../images/arabic-background.jpg');
+    background-size: cover;
+    background-position: center;
+    color: white;
+    text-align: center;
+    padding: 8rem 0;
+    position: relative;
+}
+
+.hero::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 50px;
+    background: linear-gradient(to top, var(--background-color), transparent);
+}
+
+.hero h2 {
+    font-size: 3.2rem;
+    margin-bottom: 1.5rem;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+    animation: fadeInDown 1s ease-out;
+}
+
+.hero p {
+    font-size: 1.5rem;
+    margin-bottom: 2.5rem;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+    line-height: 1.8;
+    animation: fadeInUp 1s ease-out;
+}
+
+.btn {
+    display: inline-block;
+    background-color: var(--secondary-color);
+    color: white;
+    padding: 1rem 2rem;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    font-size: 1.1rem;
+    position: relative;
+    overflow: hidden;
+    z-index: 1;
+}
+
+.btn::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 0%;
+    height: 100%;
+    background-color: rgba(255,255,255,0.1);
+    transition: all 0.3s ease;
+    z-index: -1;
+}
+
+.btn:hover::before {
+    width: 100%;
+}
+
+.btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 8px rgba(0,0,0,0.15);
+}
+
+.btn-secondary {
+    background-color: var(--accent-color);
+}
+
+.btn-secondary:hover {
+    background-color: var(--light-accent);
+}
+
+/* Features Section */
+.features {
+    padding: 6rem 0;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 3.5rem;
+    position: relative;
+    font-size: 2.2rem;
+    color: var(--primary-color);
+}
+
+.section-title::after {
+    content: '';
+    display: block;
+    width: 80px;
+    height: 4px;
+    background-color: var(--secondary-color);
+    margin: 1rem auto 0;
+    border-radius: 2px;
+}
+
+.feature-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2.5rem;
+}
+
+.feature-card {
+    background-color: var(--card-bg);
+    border-radius: 8px;
+    padding: 2.5rem;
+    box-shadow: 0 10px 15px rgba(0,0,0,0.05);
+    transition: all 0.3s ease;
+    border-top: 4px solid var(--accent-color);
+}
+
+.feature-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 20px rgba(0,0,0,0.1);
+}
+
+.feature-card h3 {
+    color: var(--primary-color);
+    margin-bottom: 1.2rem;
+    font-size: 1.6rem;
+    position: relative;
+}
+
+.feature-card i {
+    color: var(--secondary-color);
+    margin-left: 0.5rem;
+}
+
+.feature-card p {
+    font-size: 1.1rem;
+    color: #666;
+}
+
+/* Lessons Section */
+.lessons-section {
+    padding: 6rem 0;
+    background-color: #f0f5f9;
+}
+
+.lessons-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 2.5rem;
+}
+
+.lesson-card {
+    background-color: var(--card-bg);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: var(--card-shadow);
+    transition: var(--hover-transition);
+}
+
+.lesson-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 20px rgba(0,0,0,0.15);
+}
+
+.lesson-image {
+    position: relative;
+    overflow: hidden;
+}
+
+.lesson-image img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.lesson-card:hover .lesson-image img {
+    transform: scale(1.05);
+}
+
+.lesson-level {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background-color: var(--secondary-color);
+    color: white;
+    padding: 0.3rem 0.8rem;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    font-weight: bold;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+}
+
+.lesson-content {
+    padding: 1.5rem;
+    background-color: var(--card-bg);
+    border-bottom: 3px solid transparent;
+    transition: var(--hover-transition);
+}
+
+.lesson-card:hover .lesson-content {
+    border-bottom: 3px solid var(--accent-color);
+}
+
+.lesson-content h3 {
+    font-size: 1.4rem;
+    margin-bottom: 0.8rem;
+    color: var(--primary-color);
+}
+
+.lesson-content p {
+    color: #666;
+    margin-bottom: 1.2rem;
+}
+
+/* Vocabulary Section */
+.vocabulary-section {
+    padding: 6rem 0;
+    background: linear-gradient(to bottom, #fff, #f8f9fa);
+}
+
+.section-description {
+    text-align: center;
+    max-width: 800px;
+    margin: -2rem auto 3rem;
+    color: #666;
+    font-size: 1.2rem;
+}
+
+.vocabulary-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+    animation: fadeIn 0.8s ease-out;
+}
+
+.vocabulary-item {
+    background-color: var(--card-bg);
+    border-radius: 8px;
+    padding: 1.5rem;
+    box-shadow: var(--card-shadow);
+    transition: var(--hover-transition);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-bottom: 3px solid transparent;
+}
+
+.vocabulary-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    border-bottom: 3px solid var(--accent-color);
+}
+
+.word-example {
+    font-size: 0.95rem;
+    color: #666;
+    margin-bottom: 1rem;
+    font-style: italic;
+    background-color: rgba(41, 128, 185, 0.05);
+    padding: 0.5rem;
+    border-radius: 4px;
+    text-align: center;
+}
+
+.word-arabic {
+    font-size: 2rem;
+    font-weight: bold;
+    margin-bottom: 0.5rem;
+    color: var(--primary-color);
+    text-shadow: 1px 1px 1px rgba(0,0,0,0.1);
+}
+
+.word-meaning {
+    font-size: 1.3rem;
+    color: #666;
+    margin-bottom: 1rem;
+    font-style: italic;
+}
+
+.audio-player {
+    cursor: pointer;
+    color: var(--accent-color);
+    font-size: 0.9rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    transition: var(--hover-transition);
+    padding: 0.5rem 1rem;
+    background-color: rgba(41, 128, 185, 0.1);
+    border-radius: 20px;
+}
+
+.audio-player:hover {
+    color: white;
+    background-color: var(--accent-color);
+}
+
+/* Exams Section */
+.exams-section {
+    padding: 6rem 0;
+    background: linear-gradient(to bottom, #f0f5f9, #e6eef5);
+    border-top: 1px solid var(--border-color);
+    border-bottom: 1px solid var(--border-color);
+}
+
+.exam-card {
+    background-color: var(--card-bg);
+    border-radius: 12px;
+    padding: 2rem;
+    box-shadow: var(--card-shadow);
+    margin-bottom: 2rem;
+    border-left: 4px solid var(--accent-color);
+    transition: var(--hover-transition);
+}
+
+.exam-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 15px rgba(0,0,0,0.1);
+}
+
+.exam-question {
+    font-size: 1.4rem;
+    font-weight: bold;
+    margin-bottom: 1.5rem;
+    color: var(--primary-color);
+    position: relative;
+    padding-right: 1.5rem;
+}
+
+.exam-question:before {
+    content: '؟';
+    position: absolute;
+    right: 0;
+    color: var(--secondary-color);
+}
+
+.exam-options {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1rem;
+}
+
+.exam-option {
+    background-color: #f5f5f5;
+    padding: 1rem 1.5rem;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: var(--hover-transition);
+    text-align: center;
+    border-right: 3px solid transparent;
+    position: relative;
+}
+
+.exam-option:hover {
+    background-color: #e0e0e0;
+    border-right: 3px solid var(--accent-color);
+    padding-right: 2rem;
+}
+
+.exam-option.selected {
+    background-color: var(--accent-color);
+    color: white;
+    border-right: 3px solid var(--secondary-color);
+}
+
+.exam-option.correct {
+    background-color: var(--success-color);
+    color: white;
+}
+
+.exam-option.incorrect {
+    background-color: var(--error-color);
+    color: white;
+}
+
+.exam-submit {
+    text-align: center;
+    margin-top: 2.5rem;
+    animation: fadeInUp 0.8s ease-out;
+}
+
+/* Getting Started Section */
+.getting-started {
+    padding: 6rem 0;
+    background: linear-gradient(135deg, #fff, #f5f5f5);
+    position: relative;
+    overflow: hidden;
+}
+
+.getting-started:before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 5px;
+    background: linear-gradient(to right, var(--primary-color), var(--secondary-color));
+}
+
+.getting-started h2 {
+    text-align: center;
+    margin-bottom: 3rem;
+    font-size: 2.2rem;
+    color: var(--primary-color);
+    position: relative;
+}
+
+.getting-started h2::after {
+    content: '';
+    display: block;
+    width: 80px;
+    height: 4px;
+    background-color: var(--secondary-color);
+    margin: 1rem auto 0;
+    border-radius: 2px;
+}
+
+.getting-started ol {
+    max-width: 800px;
+    margin: 0 auto;
+    padding-right: 2rem;
+}
+
+.getting-started li {
+    margin-bottom: 1.5rem;
+    font-size: 1.2rem;
+    position: relative;
+    padding-right: 2rem;
+}
+
+.getting-started li::before {
+    content: '';
+    position: absolute;
+    right: 0;
+    top: 0.5rem;
+    width: 10px;
+    height: 10px;
+    background-color: var(--secondary-color);
+    border-radius: 50%;
+}
+
+.getting-started a {
+    color: var(--accent-color);
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+.getting-started a:hover {
+    color: var(--secondary-color);
+    text-decoration: underline;
+}
+
+/* Footer */
+footer {
+    background-color: var(--primary-color);
+    color: white;
+    padding: 2rem 0;
+    text-align: center;
+}
+
+/* Animations */
+@keyframes fadeInDown {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.animate-fade-in {
+    animation: fadeIn 1s ease-out;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+/* Exams Page Styles */
+.exams-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    margin-bottom: 3rem;
+}
+
+.exam-block {
+    background-color: var(--card-bg);
+    border-radius: 12px;
+    padding: 2rem;
+    box-shadow: var(--card-shadow);
+    transition: var(--hover-transition);
+    border-bottom: 3px solid transparent;
+}
+
+.exam-block:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+    border-bottom: 3px solid var(--accent-color);
+}
+
+.exam-block h3 {
+    color: var(--primary-color);
+    margin-bottom: 1rem;
+    font-size: 1.4rem;
+}
+
+.exam-block i {
+    color: var(--secondary-color);
+    margin-left: 0.5rem;
+}
+
+.exam-info {
+    display: flex;
+    gap: 1.5rem;
+    margin: 1.5rem 0;
+    color: #666;
+}
+
+.exam-container {
+    background-color: var(--card-bg);
+    border-radius: 12px;
+    padding: 2rem;
+    box-shadow: var(--card-shadow);
+    margin-top: 2rem;
+}
+
+.exam-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.exam-timer {
+    background-color: var(--primary-color);
+    color: white;
+    padding: 0.5rem 1rem;
+    border-radius: 20px;
+    font-weight: bold;
+}
+
+.question-container {
+    margin-bottom: 2rem;
+}
+
+.exam-navigation {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 2rem 0;
+}
+
+.exam-result {
+    background-color: var(--card-bg);
+    border-radius: 12px;
+    padding: 3rem;
+    box-shadow: var(--card-shadow);
+    text-align: center;
+    margin-top: 2rem;
+}
+
+.result-score {
+    font-size: 5rem;
+    font-weight: bold;
+    color: var(--primary-color);
+    margin: 2rem 0;
+    position: relative;
+    display: inline-block;
+}
+
+.score-percent {
+    font-size: 2rem;
+    position: absolute;
+    top: 0.5rem;
+    right: -2rem;
+}
+
+.result-details {
+    display: flex;
+    justify-content: center;
+    gap: 3rem;
+    margin: 2rem 0;
+}
+
+.result-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.result-actions {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    margin-top: 2rem;
+}
+
+/* Enhanced Vocabulary Display */
+.vocabulary-dictionary {
+    margin-top: 3rem;
+    padding: 2rem;
+    background-color: var(--card-bg);
+    border-radius: 12px;
+    box-shadow: var(--card-shadow);
+}
+
+.dictionary-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2rem;
+    border-bottom: 1px solid var(--border-color);
+    padding-bottom: 1rem;
+}
+
+.dictionary-search {
+    display: flex;
+    gap: 0.5rem;
+}
+
+.dictionary-search input {
+    padding: 0.5rem 1rem;
+    border: 1px solid var(--border-color);
+    border-radius: 4px;
+    font-family: 'Amiri', serif;
+}
+
+.dictionary-search button {
+    background-color: var(--accent-color);
+    color: white;
+    border: none;
+    border-radius: 4px;
+    padding: 0.5rem 1rem;
+    cursor: pointer;
+    transition: var(--hover-transition);
+}
+
+.dictionary-search button:hover {
+    background-color: var(--primary-color);
+}
+
+.word-pair {
+    display: flex;
+    justify-content: space-between;
+    padding: 1rem 0;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.word-pair:last-child {
+    border-bottom: none;
+}
+
+.word-arabic-large {
+    font-size: 1.8rem;
+    font-weight: bold;
+    color: var(--primary-color);
+}
+
+.word-details {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.word-pronunciation {
+    color: #666;
+    font-style: italic;
+}
+
+.word-english {
+    font-size: 1.4rem;
+    color: var(--secondary-color);
+}
+
+.word-example {
+    margin-top: 0.5rem;
+    padding: 0.5rem;
+    background-color: rgba(41, 128, 185, 0.1);
+    border-radius: 4px;
+    font-style: italic;
+}
+
+/* Responsive Styles */
+@media (max-width: 768px) {
+    header h1 {
+        font-size: 2rem;
+    }
+    
+    .hero h2 {
+        font-size: 2.5rem;
+    }
+    
+    .hero p {
+        font-size: 1.2rem;
+    }
+    
+    .feature-grid,
+    .lessons-grid,
+    .vocabulary-container {
+        grid-template-columns: 1fr;
+    }
+    
+    .exam-options {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Page Header for Inner Pages */
+.page-header {
+    background: linear-gradient(135deg, var(--gradient-start), var(--gradient-end));
+    color: white;
+    padding: 4rem 0;
+    text-align: center;
+    position: relative;
+}
+
+.page-header::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 30px;
+    background: linear-gradient(to top, var(--background-color), transparent);
+}
+
+.page-header h1 {
+    font-size: 2.8rem;
+    margin-bottom: 1rem;
+    text-shadow: 1px 1px 3px rgba(0,0,0,0.3);
+}
+
+.page-header p {
+    font-size: 1.3rem;
+    max-width: 800px;
+    margin: 0 auto;
+    opacity: 0.9;
+}
+
+/* Content Sections */
+.content-section {
+    padding: 4rem 0;
+}
+
+.content-section h2 {
+    font-size: 2rem;
+    color: var(--primary-color);
+    margin-bottom: 2rem;
+    position: relative;
+    padding-bottom: 0.5rem;
+}
+
+.content-section h2::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    width: 60px;
+    height: 3px;
+    background-color: var(--secondary-color);
+}
+
+.text-center {
+    text-align: center;
+}
